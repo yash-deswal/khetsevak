@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+
+{% block title %}Video Detection - KhetSevak{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+    <h1 class="text-center mb-4">Video Disease Detection</h1>
+    
+    <div class="row">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="mb-0">Video Source</h5>
+                </div>
+                <div class="card-body">
+                    <form id="videoUploadForm" enctype="multipart/form-data">
+                        <div class="mb-3">
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="videoSource" id="uploadSource" value="upload" checked>
+                                <label class="form-check-label" for="uploadSource">
+                                    Upload Video
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="videoSource" id="droneSource" value="drone">
+                                <label class="form-check-label" for="droneSource">
+                                    Drone Feed
+                                </label>
+                            </div>
+                        </div>
+
+                        <div id="uploadSection">
+                            <div class="mb-3">
+                                <label for="paddyVideo" class="form-label">Select Video File</label>
+                                <input type="file" class="form-control" name="video" id="paddyVideo" accept="video/*" required>
+                            </div>
+                        </div>
+
+                        <div id="droneSection" style="display: none;">
+                            <div class="mb-3">
+                                <label for="droneUrl" class="form-label">Drone Feed URL</label>
+                                <input type="url" class="form-control" id="droneUrl" placeholder="Enter drone feed URL">
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Process Video</button>
+                        <button type="button" id="stopDetection" class="btn btn-danger" style="display: none;">Stop Detection</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div id="noVideoPlaceholder" class="card">
+                <div class="card-body text-center">
+                    <p class="mb-0">No video selected</p>
+                </div>
+            </div>
+
+            <div id="result" class="card mt-4" style="display: none;">
+                <div class="card-header bg-success text-white">
+                    <h5 class="mb-0">Processed Video</h5>
+                </div>
+                <div class="card-body text-center">
+                    <video id="processedVideo" controls style="max-width: 100%;">
+                        <source id="processedVideoSource" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+
+            <div id="droneFeed" style="display: none;">
+                <video id="videoPlayer" style="display: none; max-width: 100%;" controls>
+                    Your browser does not support the video tag.
+                </video>
+                <canvas id="videoCanvas" style="display: none;"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <div id="detectionResults" class="card mt-4" style="display: none;">
+        <div class="card-header bg-info text-white">
+            <h5 class="mb-0">Detection Results</h5>
+        </div>
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Disease</th>
+                            <th>Confidence</th>
+                            <th>Location</th>
+                        </tr>
+                    </thead>
+                    <tbody id="resultsBody">
+                    </tbody>
+                </table>
+            </div>
+            <button id="exportResults" class="btn btn-success">Export Results</button>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/video_detection.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+
+{% block title %}Home - KhetSevak{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="row align-items-center">
+        <div class="col-md-6">
+            <h1 class="display-4 mb-4">Welcome to KhetSevak</h1>
+            <p class="lead mb-4">Your intelligent companion for paddy disease detection and management. Using advanced AI technology to protect your crops and maximize yield.</p>
+            <div class="d-grid gap-3 d-md-block">
+                <a href="{{ url_for('image_detection') }}" class="btn btn-success btn-lg me-md-2">
+                    <i class="bi bi-image"></i> Image Detection
+                </a>
+                <a href="{{ url_for('video_detection') }}" class="btn btn-primary btn-lg">
+                    <i class="bi bi-camera-video"></i> Video Detection
+                </a>
+            </div>
+        </div>
+        <div class="col-md-6 mt-4 mt-md-0">
+            <div class="card shadow-lg">
+                <div class="card-body">
+                    <h3 class="card-title">Features</h3>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">
+                            <i class="bi bi-check-circle-fill text-success"></i>
+                            Real-time disease detection
+                        </li>
+                        <li class="list-group-item">
+                            <i class="bi bi-check-circle-fill text-success"></i>
+                            Support for both image and video analysis
+                        </li>
+                        <li class="list-group-item">
+                            <i class="bi bi-check-circle-fill text-success"></i>
+                            Detailed disease information and treatment suggestions
+                        </li>
+                        <li class="list-group-item">
+                            <i class="bi bi-check-circle-fill text-success"></i>
+                            Export and share detection results
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-5">
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h4 class="card-title">Image Detection</h4>
+                    <p class="card-text">Upload images of your paddy field for instant disease detection and analysis.</p>
+                    <a href="{{ url_for('image_detection') }}" class="btn btn-outline-success">Try Now</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h4 class="card-title">Video Detection</h4>
+                    <p class="card-text">Process videos or connect to a drone feed for continuous monitoring.</p>
+                    <a href="{{ url_for('video_detection') }}" class="btn btn-outline-primary">Try Now</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h4 class="card-title">Treatment Guide</h4>
+                    <p class="card-text">Get expert recommendations for treating detected diseases.</p>
+                    <a href="{{ url_for('about') }}" class="btn btn-outline-info">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %} 

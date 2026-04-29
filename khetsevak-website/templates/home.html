@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<div class="hero-section text-center py-5 bg-light">
+    <h1 class="display-4">Real-Time Paddy Disease Detection using AI</h1>
+    <p class="lead">Identify diseases in your paddy crops quickly and accurately</p>
+    
+    <div class="mt-4">
+        <a href="/image-detection" class="btn btn-success btn-lg mx-2">Try Image Detection</a>
+        <a href="/video-detection" class="btn btn-outline-success btn-lg mx-2">Try Video Detection</a>
+    </div>
+    
+    <!-- Placeholder for drone animation -->
+    <div class="mt-5">
+        <img src="static\uploads\drone.webp" alt="Drone flying over crops" class="img-fluid rounded" style="max-height: 400px;">
+    </div>
+</div>
+
+<div class="row mt-5">
+    <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">Fast Detection</h5>
+                <p class="card-text">Get instant results for paddy diseases using our advanced AI models.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">Accurate Results</h5>
+                <p class="card-text">Our system identifies multiple diseases with high accuracy.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">Remedial Suggestions</h5>
+                <p class="card-text">Get treatment recommendations for detected diseases.</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

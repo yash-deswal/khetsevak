@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+
+{% block title %}Our Team{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-8 mx-auto">
+        <h2 class="text-center mb-4">Meet Our Team</h2>
+        
+        <div class="row">
+            <!-- Team Member 1 -->
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body text-center">
+                        <img src="/static/uploads/cv ph.png" class="rounded-circle mb-3" width="150" alt="Team Member">
+                        <h4 class="card-title">Ayush</h4>
+                        <h6 class="card-subtitle mb-2 text-muted">AI/WEB Developer</h6>
+                        <p class="card-text">"Empowering farmers with technology is my passion."</p>
+                        <p class="card-text"><small class="text-muted">Registration No: 12321403</small></p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Team Member 2 -->
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body text-center">
+                        <img src="/static/uploads/WhatsApp Image 2025-04-10 at 4.28.54 PM.jpeg" class="rounded-circle mb-3" width="150" alt="Team Member">
+                        <h4 class="card-title">Yash Deswal</h4>
+                        <h6 class="card-subtitle mb-2 text-muted">AI/APP Developer</h6>
+                        <p class="card-text">"Building bridges between technology and agriculture."</p>
+                        <p class="card-text"><small class="text-muted">Registration No: 12319601</small></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card mt-4">
+            <div class="card-body">
+                <h4 class="card-title">Our Guide</h4>
+                <div class="d-flex align-items-center">
+                    <img src="/static/uploads/Screenshot 2025-04-10 163236.png" class="rounded-circle me-3" width="100" alt="Guide">
+                    <div>
+                        <h5>Dr. Mohit Arora</h5>
+                        <p class="mb-1">Professor of Machine Learning</p>
+                        <p class="mb-1">Lovely Professional University</p>
+                        <p class="mb-0 text-muted">"Guiding the next generation of agri-tech innovators."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

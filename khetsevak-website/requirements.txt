@@ -1,0 +1,8 @@
+Flask==2.3.2
+Flask-Cors==3.0.10
+numpy==1.24.3
+opencv-python==4.7.0.72
+Pillow==9.5.0
+tensorflow>=2.13.0  # Updated to a compatible version for Python 3.10
+ultralytics==8.0.0
+Werkzeug==2.3.6

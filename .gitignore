@@ -1,0 +1,47 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache/build
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+khetsevak-website/venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Secrets and local env
+.env
+.env.*
+*.pem
+*.key
+
+# App runtime outputs
+khetsevak-website/static/uploads/*
+!khetsevak-website/static/uploads/.gitkeep
+*.log
+
+# ML artifacts and large binaries
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.onnx
+*.engine
+*.tflite
+*.zip
+
+# Project-specific training outputs
+video-model/train2/
+video-model/yolo-terminal.txt

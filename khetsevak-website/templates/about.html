@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+
+{% block title %}About - KhetSevak{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-8 mx-auto">
+            <h1 class="text-center mb-4">About KhetSevak</h1>
+            <div class="card shadow-lg">
+                <div class="card-body">
+                    <h3 class="mb-4">Our Mission</h3>
+                    <p class="lead">
+                        KhetSevak is dedicated to revolutionizing paddy disease detection and management through cutting-edge AI technology. Our goal is to help farmers protect their crops and maximize yields by providing early and accurate disease detection.
+                    </p>
+
+                    <h3 class="mt-5 mb-4">Technology</h3>
+                    <p>
+                        We utilize state-of-the-art deep learning models:
+                    </p>
+                    <ul class="list-group mb-4">
+                        <li class="list-group-item">
+                            <strong>Image Analysis:</strong> Advanced CNN model trained on thousands of paddy disease images
+                        </li>
+                        <li class="list-group-item">
+                            <strong>Video Processing:</strong> YOLOv8 model for real-time disease detection in video feeds
+                        </li>
+                        <li class="list-group-item">
+                            <strong>Treatment Recommendations:</strong> Expert-curated database of disease treatments
+                        </li>
+                    </ul>
+
+                    <h3 class="mt-5 mb-4">Features</h3>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="card mb-3">
+                                <div class="card-body">
+                                    <h5 class="card-title">Image Detection</h5>
+                                    <ul class="list-unstyled">
+                                        <li>✓ Instant disease detection</li>
+                                        <li>✓ High accuracy results</li>
+                                        <li>✓ Detailed analysis reports</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card mb-3">
+                                <div class="card-body">
+                                    <h5 class="card-title">Video Detection</h5>
+                                    <ul class="list-unstyled">
+                                        <li>✓ Real-time monitoring</li>
+                                        <li>✓ Drone feed support</li>
+                                        <li>✓ Continuous analysis</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="mt-5 mb-4">How It Works</h3>
+                    <ol class="list-group list-group-numbered mb-4">
+                        <li class="list-group-item">Upload an image or video of your paddy field</li>
+                        <li class="list-group-item">Our AI models analyze the content for disease patterns</li>
+                        <li class="list-group-item">Receive detailed results and treatment recommendations</li>
+                        <li class="list-group-item">Export and share the analysis reports</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
